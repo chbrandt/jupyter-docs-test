@@ -68,6 +68,9 @@
 |jupyterhub/jupyterhub|2134|Docs: Unclear / confusing DB upgrade instructions|https://github.com/jupyterhub/jupyterhub/issues/2134|
 |jupyterhub/jupyterhub|2049|Docs: Missing a chapter on monitoring / observability|https://github.com/jupyterhub/jupyterhub/issues/2049|
 |jupyterhub/jupyterhub|1310|Customize DockerHub documentation for JupyterHub|https://github.com/jupyterhub/jupyterhub/issues/1310|
+|jupyterlab/jupyterlab|20700|Create "Save CI runner time" mode for CI tests|https://github.com/jupyterlab/jupyterlab/pull/20700|
+|jupyterlab/jupyterlab|20694|Expose extension kernel and server companion compatibility in Extension Manager|https://github.com/jupyterlab/jupyterlab/pull/20694|
+|jupyterlab/jupyterlab|20690|Allow renaming terminals|https://github.com/jupyterlab/jupyterlab/pull/20690|
 |jupyterlab/jupyterlab|20600|Show where to scope private CSS variables|https://github.com/jupyterlab/jupyterlab/pull/20600|
 |jupyterlab/jupyterlab|20599|Repair notebook example links in the release checklist|https://github.com/jupyterlab/jupyterlab/pull/20599|
 |jupyterlab/jupyterlab|20598|Explain how to show text beside a toolbar icon|https://github.com/jupyterlab/jupyterlab/pull/20598|
@@ -95,9 +98,6 @@
 |jupyterlab/jupyterlab|18280|Docs: clarify workspace state DB key handling|https://github.com/jupyterlab/jupyterlab/pull/18280|
 |jupyterlab/jupyterlab|18242|Document runtime dependencies and security considerations|https://github.com/jupyterlab/jupyterlab/pull/18242|
 |jupyterlab/jupyterlab|18135|Jupyter Book for the documentation|https://github.com/jupyterlab/jupyterlab/issues/18135|
-|jupyterlab/jupyterlab|18117|JupyterLab Interface Becomes Unresponsive During Multi-Process CPU-Intensive Operations in Terminal/Notebook|https://github.com/jupyterlab/jupyterlab/issues/18117|
-|jupyterlab/jupyterlab|18097|Document cell folding with first-line visibility and interaction behavior|https://github.com/jupyterlab/jupyterlab/pull/18097|
-|jupyterlab/jupyterlab|18088|Fix broken docs header layout on mobile and medium screens|https://github.com/jupyterlab/jupyterlab/pull/18088|
 |jupyterlab/jupyterlab-desktop|1122|Adopt jupyterlab's AGENTS.md convention|https://github.com/jupyterlab/jupyterlab-desktop/issues/1122|
 |jupyterlab/jupyterlab-desktop|891|Improve documentation for running alternative kernels|https://github.com/jupyterlab/jupyterlab-desktop/issues/891|
 |jupyterlab/jupyterlab-desktop|666|Support Windows Subsystem for Linux (WSL)|https://github.com/jupyterlab/jupyterlab-desktop/issues/666|
