@@ -67,7 +67,7 @@
 "jupyterhub/jupyterhub","2134","Docs: Unclear / confusing DB upgrade instructions","https://github.com/jupyterhub/jupyterhub/issues/2134"
 "jupyterhub/jupyterhub","2049","Docs: Missing a chapter on monitoring / observability","https://github.com/jupyterhub/jupyterhub/issues/2049"
 "jupyterhub/jupyterhub","1310","Customize DockerHub documentation for JupyterHub","https://github.com/jupyterhub/jupyterhub/issues/1310"
-"jupyterlab/jupyterlab","20722","Create 'Save CI runner time' mode for CI tests","https://github.com/jupyterlab/jupyterlab/pull/20722"
+"jupyterlab/jupyterlab","20735","Review workflow triggers and reformat conditions","https://github.com/jupyterlab/jupyterlab/pull/20735"
 "jupyterlab/jupyterlab","20713","Document that PRs need to be useful","https://github.com/jupyterlab/jupyterlab/pull/20713"
 "jupyterlab/jupyterlab","20694","Expose extension kernel and server companion compatibility in Extension Manager","https://github.com/jupyterlab/jupyterlab/pull/20694"
 "jupyterlab/jupyterlab","20692","Add static checks for Trusted Types sinks","https://github.com/jupyterlab/jupyterlab/pull/20692"
