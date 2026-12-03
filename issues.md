@@ -69,7 +69,6 @@
 |jupyterhub/jupyterhub|2049|Docs: Missing a chapter on monitoring / observability|https://github.com/jupyterhub/jupyterhub/issues/2049|
 |jupyterhub/jupyterhub|1310|Customize DockerHub documentation for JupyterHub|https://github.com/jupyterhub/jupyterhub/issues/1310|
 |jupyterlab/jupyterlab|20735|Review workflow triggers and reformat conditions|https://github.com/jupyterlab/jupyterlab/pull/20735|
-|jupyterlab/jupyterlab|20713|Document that PRs need to be useful|https://github.com/jupyterlab/jupyterlab/pull/20713|
 |jupyterlab/jupyterlab|20694|Expose extension kernel and server companion compatibility in Extension Manager|https://github.com/jupyterlab/jupyterlab/pull/20694|
 |jupyterlab/jupyterlab|20692|Add static checks for Trusted Types sinks|https://github.com/jupyterlab/jupyterlab/pull/20692|
 |jupyterlab/jupyterlab|20599|Repair notebook example links in the release checklist|https://github.com/jupyterlab/jupyterlab/pull/20599|
@@ -98,6 +97,7 @@
 |jupyterlab/jupyterlab|18135|Jupyter Book for the documentation|https://github.com/jupyterlab/jupyterlab/issues/18135|
 |jupyterlab/jupyterlab|18117|JupyterLab Interface Becomes Unresponsive During Multi-Process CPU-Intensive Operations in Terminal/Notebook|https://github.com/jupyterlab/jupyterlab/issues/18117|
 |jupyterlab/jupyterlab|18097|Document cell folding with first-line visibility and interaction behavior|https://github.com/jupyterlab/jupyterlab/pull/18097|
+|jupyterlab/jupyterlab|18088|Fix broken docs header layout on mobile and medium screens|https://github.com/jupyterlab/jupyterlab/pull/18088|
 |jupyterlab/jupyterlab-desktop|1122|Adopt jupyterlab's AGENTS.md convention|https://github.com/jupyterlab/jupyterlab-desktop/issues/1122|
 |jupyterlab/jupyterlab-desktop|891|Improve documentation for running alternative kernels|https://github.com/jupyterlab/jupyterlab-desktop/issues/891|
 |jupyterlab/jupyterlab-desktop|666|Support Windows Subsystem for Linux (WSL)|https://github.com/jupyterlab/jupyterlab-desktop/issues/666|
