@@ -69,6 +69,7 @@
 |jupyterhub/jupyterhub|2134|Docs: Unclear / confusing DB upgrade instructions|https://github.com/jupyterhub/jupyterhub/issues/2134|
 |jupyterhub/jupyterhub|2049|Docs: Missing a chapter on monitoring / observability|https://github.com/jupyterhub/jupyterhub/issues/2049|
 |jupyterhub/jupyterhub|1310|Customize DockerHub documentation for JupyterHub|https://github.com/jupyterhub/jupyterhub/issues/1310|
+|jupyterlab/jupyterlab|20819|Change kernel commOverSubshells default setting to disabled|https://github.com/jupyterlab/jupyterlab/pull/20819|
 |jupyterlab/jupyterlab|20802|Upgrade react-jsonschema-form to version 6|https://github.com/jupyterlab/jupyterlab/pull/20802|
 |jupyterlab/jupyterlab|20801|Upgrade to Vega 6 and Vega-Lite 6|https://github.com/jupyterlab/jupyterlab/pull/20801|
 |jupyterlab/jupyterlab|20796|Clarify 'import' command functionality in documentation|https://github.com/jupyterlab/jupyterlab/pull/20796|
@@ -98,7 +99,6 @@
 |jupyterlab/jupyterlab|18321|Docs: document how links are handled in notebooks|https://github.com/jupyterlab/jupyterlab/pull/18321|
 |jupyterlab/jupyterlab|18309|Docs: clarify editable vs generated files for non-developers|https://github.com/jupyterlab/jupyterlab/pull/18309|
 |jupyterlab/jupyterlab|18281|Explain file creation behavior with multiple drives|https://github.com/jupyterlab/jupyterlab/pull/18281|
-|jupyterlab/jupyterlab|18280|Docs: clarify workspace state DB key handling|https://github.com/jupyterlab/jupyterlab/pull/18280|
 |jupyterlab/jupyterlab-desktop|1122|Adopt jupyterlab's AGENTS.md convention|https://github.com/jupyterlab/jupyterlab-desktop/issues/1122|
 |jupyterlab/jupyterlab-desktop|891|Improve documentation for running alternative kernels|https://github.com/jupyterlab/jupyterlab-desktop/issues/891|
 |jupyterlab/jupyterlab-desktop|666|Support Windows Subsystem for Linux (WSL)|https://github.com/jupyterlab/jupyterlab-desktop/issues/666|
