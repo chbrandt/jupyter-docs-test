@@ -44,7 +44,6 @@
 |jupyter/notebook|916|File save hooks—docs & question|https://github.com/jupyter/notebook/issues/916|
 |jupyter/notebook|811|Internal links / references to outputs|https://github.com/jupyter/notebook/issues/811|
 |jupyter/notebook|788|Add a doc page for tips on using Spark|https://github.com/jupyter/notebook/issues/788|
-|jupyterhub/jupyterhub|5636|changelog for 6.3|https://github.com/jupyterhub/jupyterhub/pull/5636|
 |jupyterhub/jupyterhub|5635|Move custom error docs to a more central location|https://github.com/jupyterhub/jupyterhub/issues/5635|
 |jupyterhub/jupyterhub|5394|docs: clarify upgrade-db subcommand vs --upgrade-db flag|https://github.com/jupyterhub/jupyterhub/pull/5394|
 |jupyterhub/jupyterhub|5081|The API docs are incomplete|https://github.com/jupyterhub/jupyterhub/issues/5081|
