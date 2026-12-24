@@ -72,7 +72,6 @@
 |jupyterlab/jupyterlab|20895|Document JPY_SESSION_NAME in the notebook user guide|https://github.com/jupyterlab/jupyterlab/pull/20895|
 |jupyterlab/jupyterlab|20883|Use Playwright `webServer`|https://github.com/jupyterlab/jupyterlab/pull/20883|
 |jupyterlab/jupyterlab|20849|Show how to add a cell tag from a notebook extension|https://github.com/jupyterlab/jupyterlab/pull/20849|
-|jupyterlab/jupyterlab|20845|Replace the YouTube videos with links to generated screencasts in the documentation|https://github.com/jupyterlab/jupyterlab/pull/20845|
 |jupyterlab/jupyterlab|20825|Add a browser walkthrough to the JupyterLab getting-started guide|https://github.com/jupyterlab/jupyterlab/pull/20825|
 |jupyterlab/jupyterlab|20823|Change default commsOverSubshells setting in @jupyterlab/services to disabled|https://github.com/jupyterlab/jupyterlab/pull/20823|
 |jupyterlab/jupyterlab|20802|Upgrade react-jsonschema-form to version 6|https://github.com/jupyterlab/jupyterlab/pull/20802|
@@ -98,6 +97,7 @@
 |jupyterlab/jupyterlab|19081|Fix default 'content' option in RestContentProvider fetch|https://github.com/jupyterlab/jupyterlab/pull/19081|
 |jupyterlab/jupyterlab|19033|Add Sphinx spelling script for changed doc lines|https://github.com/jupyterlab/jupyterlab/pull/19033|
 |jupyterlab/jupyterlab|18934|Document how links are handled in notebooks|https://github.com/jupyterlab/jupyterlab/pull/18934|
+|jupyterlab/jupyterlab|18845|Fix `LabIcon` SVG ID collisions for gradients, use official Python and R icons|https://github.com/jupyterlab/jupyterlab/pull/18845|
 |jupyterlab/jupyterlab-desktop|1122|Adopt jupyterlab's AGENTS.md convention|https://github.com/jupyterlab/jupyterlab-desktop/issues/1122|
 |jupyterlab/jupyterlab-desktop|891|Improve documentation for running alternative kernels|https://github.com/jupyterlab/jupyterlab-desktop/issues/891|
 |jupyterlab/jupyterlab-desktop|666|Support Windows Subsystem for Linux (WSL)|https://github.com/jupyterlab/jupyterlab-desktop/issues/666|
